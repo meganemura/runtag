@@ -4,7 +4,7 @@ The format follows Keep a Changelog, and the versions follow SemVer. Before 1.0 
 
 ## Unreleased
 
-- This is a breaking change. `engines.node` is `^22.23.4 || ^24.22.1 || >=26.12.1`. Node.js 20, Node.js 23, and Node.js 25 are outside that range.
+- This is a breaking change. `engines.node` is `^24.22.1 || >=26.12.1`. Node.js 20, Node.js 22, Node.js 23, and Node.js 25 are outside that range.
 
 ## 0.2.0 (2026-10-21)
 
